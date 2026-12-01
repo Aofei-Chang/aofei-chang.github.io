@@ -59,6 +59,10 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
   background: linear-gradient(to bottom, rgba(20,14,16,0) 30%, rgba(20,14,16,.78) 100%);
 }
 .side-inner { position: relative; padding: 48px 44px; }
+.avatar {
+  width: 112px; height: 112px; border-radius: 50%; object-fit: cover; display: block;
+  border: 3px solid rgba(255,255,255,.85); box-shadow: 0 6px 20px rgba(0,0,0,.3); margin-bottom: 20px;
+}
 .side h1 { font: 500 2.6rem/1.1 var(--serif); margin: 0 0 4px; letter-spacing: -.01em; }
 .side .cn { font-size: 1.05rem; opacity: .85; margin: 0 0 18px; }
 .side .role { margin: 0 0 22px; font-size: .98rem; line-height: 1.55; opacity: .95; }
@@ -128,6 +132,7 @@ footer { color: var(--muted); font-size: .8rem; border-top: 1px solid var(--line
   .side { position: relative; height: auto; min-height: 72vh; background-position: center 30%; }
   .side-inner { padding: 120px 20px 28px; }
   .side h1 { font-size: 2.2rem; }
+  .avatar { width: 96px; height: 96px; }
   main { padding: 36px 16px 60px; }
   .news li, .pub { grid-template-columns: 1fr; gap: 4px; }
   .entry { grid-template-columns: 1fr; }
@@ -139,6 +144,7 @@ footer { color: var(--muted); font-size: .8rem; border-top: 1px solid var(--line
 
   <aside class="side">
     <div class="side-inner">
+      <img class="avatar" src="assets/profile.jpg" alt="Portrait of Aofei Chang" width="112" height="112">
       <h1>Aofei Chang</h1>
       <p class="cn">常奥飞</p>
       <p class="role">Ph.D. Student in Computer Science<br>Siebel School of Computing and Data Science<br>University of Illinois Urbana-Champaign</p>
