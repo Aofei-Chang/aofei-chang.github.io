@@ -92,6 +92,8 @@ h2 {
 h2::after { content: ""; flex: 1; height: 1px; background: var(--line); }
 p { margin: 0 0 14px; }
 .lead { font-size: 1.05rem; }
+.about { display: grid; grid-template-columns: 1fr 200px; gap: 32px; align-items: start; }
+.about-photo { width: 100%; height: auto; display: block; border-radius: 12px; box-shadow: 0 8px 24px rgba(0,0,0,.12); }
 .muted { color: var(--muted); }
 
 /* News */
@@ -133,6 +135,8 @@ footer { color: var(--muted); font-size: .8rem; border-top: 1px solid var(--line
   .side-inner { padding: 120px 20px 28px; }
   .side h1 { font-size: 2.2rem; }
   .avatar { width: 96px; height: 96px; }
+  .about { grid-template-columns: 1fr; gap: 20px; }
+  .about-photo { order: -1; max-width: 240px; }
   main { padding: 36px 16px 60px; }
   .news li, .pub { grid-template-columns: 1fr; gap: 4px; }
   .entry { grid-template-columns: 1fr; }
@@ -170,8 +174,13 @@ footer { color: var(--muted); font-size: .8rem; border-top: 1px solid var(--line
 
     <section id="about">
       <h2>About</h2>
-      <p class="lead">I am a Ph.D. student in Computer Science at the <a href="https://siebelschool.illinois.edu/" target="_blank" rel="noopener">University of Illinois Urbana-Champaign</a>, advised by Dr. Fenglong Ma. I joined UIUC in Fall 2026 after doctoral studies in Informatics at Penn State, where I also received my M.S. I earned my B.E. in Big Data Management and Application from Peking University.</p>
-      <p>My research advances <strong>medical multimodal large language models</strong>, with an emphasis on grounded visual–textual understanding, fine-grained perception, and reliable reasoning. I have interned at GE HealthCare, building grounded and hallucination-resistant medical vision–language models, and at Amazon, working on language capabilities for generative recommendation.</p>
+      <div class="about">
+        <div>
+          <p class="lead">I am a Ph.D. student in Computer Science at the <a href="https://siebelschool.illinois.edu/" target="_blank" rel="noopener">University of Illinois Urbana-Champaign</a>, advised by Dr. Fenglong Ma. I joined UIUC in Fall 2026 after doctoral studies in Informatics at Penn State, where I also received my M.S. I earned my B.E. in Big Data Management and Application from Peking University.</p>
+          <p>My research advances <strong>medical multimodal large language models</strong>, with an emphasis on grounded visual–textual understanding, fine-grained perception, and reliable reasoning. I have interned at GE HealthCare, building grounded and hallucination-resistant medical vision–language models, and at Amazon, working on language capabilities for generative recommendation.</p>
+        </div>
+        <img class="about-photo" src="assets/profile-about.jpg" alt="Aofei Chang on the Hudson River waterfront with the New York City skyline" width="640" height="800">
+      </div>
     </section>
 
     <section id="news">
